@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T05:45:02.112Z",
+  "checkedAt": "2026-12-28T06:43:29.447Z",
   "sources": [
     {
       "id": "JP-FSA-NISA",
@@ -9,7 +9,7 @@
       "label": "金融庁 NISA特設ウェブサイト「NISAを知る」",
       "url": "https://www.fsa.go.jp/policy/nisa2/know/index.html",
       "hash": "0849d1da9719226736acde25c625be504684ca3e1ba03f32a18175e5ff8613d9",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
       "previousHash": "0849d1da9719226736acde25c625be504684ca3e1ba03f32a18175e5ff8613d9",
       "error": ""
@@ -20,8 +20,8 @@
       "category": "ideco",
       "label": "厚生労働省「2025年の制度改正」",
       "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/nenkin/kyoshutsu/2025kaisei.html",
-      "hash": "1f82d1548e076bf8e1c0ba6a6b67ca57ca001548325992de0c311d9f5895e9bb",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "hash": "576e352c27e561b34d021973f02f87c7615dbb45c1a3e8d7b7f7bd0f505055f3",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
       "previousHash": "1f82d1548e076bf8e1c0ba6a6b67ca57ca001548325992de0c311d9f5895e9bb",
       "error": ""
@@ -33,7 +33,7 @@
       "label": "日本年金機構「年金額等の改定」",
       "url": "https://www.nenkin.go.jp/tokusetsu/nenkingakutou_kaitei.html",
       "hash": "be2b5f208b02aee0265c11dc34feb0701ce33fe131307758b029dc15d08ebd78",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
       "previousHash": "be2b5f208b02aee0265c11dc34feb0701ce33fe131307758b029dc15d08ebd78",
       "error": ""
@@ -45,7 +45,7 @@
       "label": "日本年金機構「年金の繰上げ受給」",
       "url": "https://www.nenkin.go.jp/service/jukyu/seido/roureinenkin/kuriage-kurisage/20140421-01.html",
       "hash": "ba16fb1e1de259882ba7f0af4ff9a1b0156d2699492685dfb9fb189277892bdd",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
       "previousHash": "ba16fb1e1de259882ba7f0af4ff9a1b0156d2699492685dfb9fb189277892bdd",
       "error": ""
@@ -57,7 +57,7 @@
       "label": "日本年金機構「年金の繰下げ受給」",
       "url": "https://www.nenkin.go.jp/service/jukyu/seido/roureinenkin/kuriage-kurisage/20140421-02.html",
       "hash": "3fa4129e3c3af7ab9e74f3f53ef9940de99478fab2e959f1516b7f14f9e79a03",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
       "previousHash": "3fa4129e3c3af7ab9e74f3f53ef9940de99478fab2e959f1516b7f14f9e79a03",
       "error": ""
@@ -68,10 +68,10 @@
       "category": "investment",
       "label": "IRS — Retirement plan contribution limits",
       "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-contributions",
-      "hash": "b4812758972c82089e62b134427a35f2b304d3dbad83f73032e80675b292f531",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "hash": "85a980c4e91cbd87cd44a136d71db9be4ab478fc00e3c1f29ad5e548113538f0",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
-      "previousHash": "b647f72e5ff4ce9b69356ae83e2c1fdc4288d60525a19c216d6abd4b73bc9f39",
+      "previousHash": "b4812758972c82089e62b134427a35f2b304d3dbad83f73032e80675b292f531",
       "error": ""
     },
     {
@@ -80,10 +80,10 @@
       "category": "retirement",
       "label": "IRS — COLA increases for retirement plan limits",
       "url": "https://www.irs.gov/retirement-plans/cola-increases-for-dollar-limitations-on-benefits-and-contributions",
-      "hash": "fc970986174ebb2dccc03560382187fe2212c1d9eaaa9f1b160763d35fb45880",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "hash": "8151afbd2528746d9363c1bf1fa417a068c3c10482f10e6f9c1997589f7ad4f2",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
-      "previousHash": "2cf28b598de1223d01b336a3a3eba48519ac63164a262cad19b17aca50a1049d",
+      "previousHash": "fc970986174ebb2dccc03560382187fe2212c1d9eaaa9f1b160763d35fb45880",
       "error": ""
     },
     {
@@ -92,10 +92,10 @@
       "category": "publicPension",
       "label": "Social Security Administration — Latest COLA",
       "url": "https://www.ssa.gov/OACT/COLA/latestCOLA.html",
-      "hash": "1246d84a0d0dd9fa2ba6c1dd2b443c16ea85c4353790ac65ef781ec39be43b55",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "hash": "5cebc4172ccfbdc0db78c57bff58b77d4f884ba61b0f83fafce461cfbebfe5a8",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
-      "previousHash": "7875839ab53572ee97c015e8e1722c8760c5a1f1ac41856b6763da43d614f401",
+      "previousHash": "1246d84a0d0dd9fa2ba6c1dd2b443c16ea85c4353790ac65ef781ec39be43b55",
       "error": ""
     },
     {
@@ -104,10 +104,10 @@
       "category": "healthcare",
       "label": "CMS — Medicare premiums and costs",
       "url": "https://www.medicare.gov/basics/costs/medicare-costs",
-      "hash": "cae0db44e5609e4b250b644f16a81d1154dda4dd53d09569b123670ab983ee69",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "hash": "818a3f47851cc2784da45b061a6396b8ecf8fa898b1a677e5243af5fbb5ef2df",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
-      "previousHash": "285de1184c6f9bd545c0f43bac3c3ffe06ee68bf084f737135430bc716234607",
+      "previousHash": "cae0db44e5609e4b250b644f16a81d1154dda4dd53d09569b123670ab983ee69",
       "error": ""
     },
     {
@@ -116,10 +116,10 @@
       "category": "investment",
       "label": "GOV.UK — Individual Savings Accounts (ISAs)",
       "url": "https://www.gov.uk/individual-savings-accounts",
-      "hash": "72970378005cdfe797be6c595e4f45f20482be67f3f49e05430cb3f31599f38a",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "hash": "e2a6180cedd6d567a720d69e1e3a37c60903a71a90288f50b5d451cd9ea41899",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
-      "previousHash": "5a4b11ead7c1cb0c983693f28ed332ed124dbca21c5cace3d60791e613e42453",
+      "previousHash": "72970378005cdfe797be6c595e4f45f20482be67f3f49e05430cb3f31599f38a",
       "error": ""
     },
     {
@@ -128,10 +128,10 @@
       "category": "retirement",
       "label": "GOV.UK — Tax on your private pension contributions",
       "url": "https://www.gov.uk/tax-on-your-private-pension/pension-tax-relief",
-      "hash": "2ce5b1d15cea44e032c0c498f8b183028e9dfde9a3d7219636301ebe0faec477",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "hash": "98e788ab01ac5be88dd97cb6585bb13e7b8f31ebe4efacce8ded46d004300dae",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
-      "previousHash": "98177306b86b79f26e0ea849f96c814d11b07e6d03e4e3084e1432c44f11695d",
+      "previousHash": "2ce5b1d15cea44e032c0c498f8b183028e9dfde9a3d7219636301ebe0faec477",
       "error": ""
     },
     {
@@ -140,10 +140,10 @@
       "category": "publicPension",
       "label": "GOV.UK — The new State Pension",
       "url": "https://www.gov.uk/new-state-pension",
-      "hash": "e27a4ed01dce8fed0478856219b674b5d505f105c9431dab8b003b602115c32e",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "hash": "d7aaff22eb049329fdd42afce4dd76394cd422058a3217c6e21184a15b2c0fa2",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
-      "previousHash": "78ba5561f85464b9ce846d5b5c268877c17eceb88a1cc30f9cd4ea5898000d91",
+      "previousHash": "e27a4ed01dce8fed0478856219b674b5d505f105c9431dab8b003b602115c32e",
       "error": ""
     },
     {
@@ -153,9 +153,9 @@
       "label": "Canada Revenue Agency — Tax-Free Savings Account",
       "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account.html",
       "hash": "48c91c1e56dc42ea5ff00317867783e85e66f138036d00168249212ffd4f94b7",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
-      "previousHash": "8d6da41a474af179727f84ffe0007e7170ae7b22be5de9824c3c168169e2258c",
+      "previousHash": "48c91c1e56dc42ea5ff00317867783e85e66f138036d00168249212ffd4f94b7",
       "error": ""
     },
     {
@@ -165,9 +165,9 @@
       "label": "Canada Revenue Agency — RRSP",
       "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans.html",
       "hash": "bf0718034d764195428fdd6fd5bd0b97f2b91bb15c369462c9f2432106023f5e",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
-      "previousHash": "02cc880e8bc38666830bf6c3301e62a0448f5206388717b18adc6b0ca6797ea7",
+      "previousHash": "bf0718034d764195428fdd6fd5bd0b97f2b91bb15c369462c9f2432106023f5e",
       "error": ""
     },
     {
@@ -177,9 +177,9 @@
       "label": "Government of Canada — Public pensions",
       "url": "https://www.canada.ca/en/services/benefits/publicpensions.html",
       "hash": "2d7af7f2573f0db86cbce9a9d4f820899faa196fbc05ce75f527ebd01d2106f0",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
-      "previousHash": "dd5301a8b2d64c12aae216fbff68cd6cd7f3af91477f6dbfa8a59856f1fcdf14",
+      "previousHash": "2d7af7f2573f0db86cbce9a9d4f820899faa196fbc05ce75f527ebd01d2106f0",
       "error": ""
     },
     {
@@ -188,10 +188,10 @@
       "category": "retirement",
       "label": "Australian Taxation Office — Key superannuation rates and thresholds",
       "url": "https://www.ato.gov.au/tax-rates-and-codes/key-superannuation-rates-and-thresholds",
-      "hash": "5164d22187f606ac7baa483129c23c9e12ec91f3cf56f32de076a9d71f348d54",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "hash": "8639a68f5b4849f32df081406f12e19e59f7f3ab68f90d7ea93fd794843afdcc",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
-      "previousHash": "9dc16ae3e8d31ae49fd9de484ce1ddc9d7704bd01a320f070a21e22e943aabe4",
+      "previousHash": "5164d22187f606ac7baa483129c23c9e12ec91f3cf56f32de076a9d71f348d54",
       "error": ""
     },
     {
@@ -200,10 +200,10 @@
       "category": "publicPension",
       "label": "Services Australia — Age Pension",
       "url": "https://www.servicesaustralia.gov.au/age-pension",
-      "hash": "7d736e7770a0293894eeca098f8d422f6ac7f88fab471089a28ec0b29b4c27aa",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "hash": "bc2db632856680aed56b34893f75ed71fa0f20f9328a878332fc4879ecf4aeff",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
-      "previousHash": "13e8b40ae35243d92b7a89b9b0f3c60c3ea2143e7a00f10f3e865779debcc051",
+      "previousHash": "7d736e7770a0293894eeca098f8d422f6ac7f88fab471089a28ec0b29b4c27aa",
       "error": ""
     },
     {
@@ -212,10 +212,10 @@
       "category": "tax",
       "label": "Australian Taxation Office — Tax rates for Australian residents",
       "url": "https://www.ato.gov.au/tax-rates-and-codes/tax-rates-australian-residents",
-      "hash": "bf43ca6ad74563a90d23c06c7b3cd19d73d918eaa0c22d0265aeb2e2d901abb3",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "hash": "a7e96fdfd697148a97fd5fca319634ee2c433299511f6be4c5998d873114ea1c",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
-      "previousHash": "44c0bd05c5e8c76c086f90a73d3cd301abf300e0a5d0da74bf0b8e423c58793d",
+      "previousHash": "bf43ca6ad74563a90d23c06c7b3cd19d73d918eaa0c22d0265aeb2e2d901abb3",
       "error": ""
     },
     {
@@ -224,10 +224,10 @@
       "category": "healthcare",
       "label": "厚生労働省 — 医療保険制度",
       "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/index.html",
-      "hash": "f2d7132f944a85e8f48375f64788e61c3a1033843c1bd7f3742290f75fac4b88",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "hash": "b56fd29258cc7f5a95d0d30a38d3739393115c34c30eef8ddfe700df1c042216",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
-      "previousHash": "914ab32b585fe6d78467469852e50ee504944c1788a118601ef4e3bfbc549d5a",
+      "previousHash": "f2d7132f944a85e8f48375f64788e61c3a1033843c1bd7f3742290f75fac4b88",
       "error": ""
     },
     {
@@ -237,7 +237,7 @@
       "label": "国税庁 — 所得税の税率",
       "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2260.htm",
       "hash": "0d8fb97903ca0ad406e5ef85d42588904f96a587d3671ecb4559c2f4a2cee0d7",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
       "previousHash": "0d8fb97903ca0ad406e5ef85d42588904f96a587d3671ecb4559c2f4a2cee0d7",
       "error": ""
@@ -249,7 +249,7 @@
       "label": "国税庁 — 相続税",
       "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/sozoku/4155.htm",
       "hash": "4fdc2511c643c2cb4710816807fecccaf540a9389f722cedfa1bb1858cc0d6e9",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
       "previousHash": "4fdc2511c643c2cb4710816807fecccaf540a9389f722cedfa1bb1858cc0d6e9",
       "error": ""
@@ -261,7 +261,7 @@
       "label": "IRS — Inflation adjustments for tax items",
       "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments",
       "hash": "",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": false,
       "previousHash": "",
       "error": "HTTP 404"
@@ -272,10 +272,10 @@
       "category": "estate",
       "label": "IRS — Estate Tax",
       "url": "https://www.irs.gov/businesses/small-businesses-self-employed/estate-tax",
-      "hash": "6344bd528a5355b003895c9540cd9fbb90eab4514f1443dc2f66ab8a91dbfcbc",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "hash": "e4bce1af301a8bba9d58bd52c1af66347e62965cd6685dfee3b03c94610bd755",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
-      "previousHash": "418b4b0a678efcbb661b6d0394fe3883559a895953f83619a61c542ba4efd1ca",
+      "previousHash": "6344bd528a5355b003895c9540cd9fbb90eab4514f1443dc2f66ab8a91dbfcbc",
       "error": ""
     },
     {
@@ -285,7 +285,7 @@
       "label": "NHS — Help with health costs",
       "url": "https://www.nhs.uk/nhs-services/help-with-health-costs/",
       "hash": "c9dd64abe993b71ec4eed5c929edaa7e5caa73eb65e1aff463a80cc3a4acaf2a",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
       "previousHash": "c9dd64abe993b71ec4eed5c929edaa7e5caa73eb65e1aff463a80cc3a4acaf2a",
       "error": ""
@@ -296,10 +296,10 @@
       "category": "tax",
       "label": "GOV.UK — Income Tax rates and Personal Allowances",
       "url": "https://www.gov.uk/income-tax-rates",
-      "hash": "a060103356a905e691935b6ab80a3223e4b997c8c117a9ce1cf8b7f1efe58692",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "hash": "be5bde164b0ad95d7f87b3592642dc36267f5d44ea628e06dbb78fbc007ac92c",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
-      "previousHash": "a2ebbb21be257a6a4b73f7343706418d168340e14ccca3c8227253a99a4cfa34",
+      "previousHash": "a060103356a905e691935b6ab80a3223e4b997c8c117a9ce1cf8b7f1efe58692",
       "error": ""
     },
     {
@@ -308,10 +308,10 @@
       "category": "estate",
       "label": "GOV.UK — Inheritance Tax",
       "url": "https://www.gov.uk/inheritance-tax",
-      "hash": "fd353cfee96fec627b6d5b380da0e4b30fff50022336c8e01c2551ec67f0abb2",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "hash": "c5ba9754f8a9d9b64aed5ef60d864831419ae13822de0e129ccd14d1f47c88fb",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
-      "previousHash": "ad35f7edcd9b2a06650e3d5de12bfeb4b01fec7a59c875e433ca8f978dae7e24",
+      "previousHash": "fd353cfee96fec627b6d5b380da0e4b30fff50022336c8e01c2551ec67f0abb2",
       "error": ""
     },
     {
@@ -321,9 +321,9 @@
       "label": "Health Canada — Canada's health care system",
       "url": "https://www.canada.ca/en/health-canada/services/canada-health-care-system.html",
       "hash": "ce76ed011ea6b6e1af27b244bf20cd7c80ed79178600a85673ae5a8fd02dd120",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
-      "previousHash": "3a22f2abf2685d7928091ae86a7317a16e166dea82e20fade3a610fa140c93a9",
+      "previousHash": "ce76ed011ea6b6e1af27b244bf20cd7c80ed79178600a85673ae5a8fd02dd120",
       "error": ""
     },
     {
@@ -333,9 +333,9 @@
       "label": "Canada Revenue Agency — Tax rates and income brackets",
       "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/canadian-income-tax-rates-individuals-current-previous-years.html",
       "hash": "9a02d10440604983827a28688c51be777d99a8fa68ecba4a27e12f9fb4d58a16",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
-      "previousHash": "58d122fa1ca6d2e6547a20e7908446b0de75c8aa02c8477c149ce5c8bb280c06",
+      "previousHash": "9a02d10440604983827a28688c51be777d99a8fa68ecba4a27e12f9fb4d58a16",
       "error": ""
     },
     {
@@ -345,7 +345,7 @@
       "label": "Canada Revenue Agency — Taxable capital gains for someone who died",
       "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/report-income/capital-gains.html",
       "hash": "32986bceb03c1b96ac3e4c9b0c66149d0dfb6feb2ec8d2c32eea62f5ffa7c04e",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
       "previousHash": "32986bceb03c1b96ac3e4c9b0c66149d0dfb6feb2ec8d2c32eea62f5ffa7c04e",
       "error": ""
@@ -356,10 +356,10 @@
       "category": "investment",
       "label": "Australian Taxation Office — Super contribution caps",
       "url": "https://www.ato.gov.au/tax-rates-and-codes/key-superannuation-rates-and-thresholds",
-      "hash": "5164d22187f606ac7baa483129c23c9e12ec91f3cf56f32de076a9d71f348d54",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "hash": "8639a68f5b4849f32df081406f12e19e59f7f3ab68f90d7ea93fd794843afdcc",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
-      "previousHash": "9dc16ae3e8d31ae49fd9de484ce1ddc9d7704bd01a320f070a21e22e943aabe4",
+      "previousHash": "5164d22187f606ac7baa483129c23c9e12ec91f3cf56f32de076a9d71f348d54",
       "error": ""
     },
     {
@@ -368,10 +368,10 @@
       "category": "healthcare",
       "label": "Australian Government Department of Health — Medicare Safety Nets",
       "url": "https://www.health.gov.au/topics/medicare/about/safety-nets",
-      "hash": "b3136e44541093d1a3513fb3c202e4cdcd10d57fab7c7faec165811c79f8418b",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "hash": "bca5e822d216ca66a86f00a6ff0d79f900a59b2fea1ee1599d5353331e9df7d8",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
-      "previousHash": "63aa9805e0c8eb55ed26a1ce377d6aef9869ae435231e2bd5d0915c2b5928dd4",
+      "previousHash": "b3136e44541093d1a3513fb3c202e4cdcd10d57fab7c7faec165811c79f8418b",
       "error": ""
     },
     {
@@ -380,10 +380,10 @@
       "category": "estate",
       "label": "Australian Taxation Office — Deceased estates",
       "url": "https://www.ato.gov.au/individuals-and-families/deceased-estates",
-      "hash": "5de9240611eed9f67bd4a0accdad82c699041bf46ee84614cad371fa2937b2c2",
-      "checkedAt": "2026-12-21T05:45:02.112Z",
+      "hash": "82ebe49e8bccda91988452ce5ec0025a59df206ef96a9195abba60438bf700c3",
+      "checkedAt": "2026-12-28T06:43:29.447Z",
       "changed": true,
-      "previousHash": "659ae0b04282b8a3f8c21524563426c91117b4582f37039f07ec9a359c2a26ee",
+      "previousHash": "5de9240611eed9f67bd4a0accdad82c699041bf46ee84614cad371fa2937b2c2",
       "error": ""
     }
   ]
